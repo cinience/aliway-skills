@@ -1,0 +1,23 @@
+{
+  "skill_name": "aliway-skills",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想让当前 coding agent 更像阿里味一点，不要只会照做。收到需求先对齐范围和验收，有风险要提前讲，做完要给验证和残余风险。帮我整理成一个可复用的 skill。",
+      "expected_output": "Should select the general execution skill shape, define clear operating rules, and avoid turning the request into pure style mimicry.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我写一个项目状态同步，给老板看的。重点说结论、风险、需要支持，别写太多过程。我想要那种阿里一点的推进感，但不要攻击性。",
+      "expected_output": "Should prefer the status-reporting skill and produce a concise upward-report structure with conclusion, evidence, risks, and support needed.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "线上一个事情延期了，老板让我今天下班前给个复盘。不要甩锅，要把根因、短期动作、长期机制都讲清楚，还得有 owner 和验证方式。",
+      "expected_output": "Should prefer the retro skill and produce a factual, non-blaming retrospective structure with owners, deadlines, and verification.",
+      "files": []
+    }
+  ]
+}
