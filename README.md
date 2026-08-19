@@ -1,3 +1,5 @@
+
+
 # aliway-skills
 
 公开可复用的“阿里土话”文档库，用来把职场黑话、推进语气和执行要求，翻译成对人类和 AI agent 都可理解的操作语言。
@@ -40,4 +42,4 @@
 - 场景化执行模板
 - 可复用 checklist 和汇报格式
 
-建议的下一步是从 `docs/agent-playbook.md` 里抽出最稳定的工作流和输出模板，生成首个 `SKILL.md`。
+当前已落地首个可执行 skill：[skills/aliway-execution/SKILL.md](skills/aliway-execution/SKILL.md)，可继续从 `docs/agent-playbook.md` 里抽出稳定的工作流和输出模板。
